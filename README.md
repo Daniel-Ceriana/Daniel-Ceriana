@@ -1,4 +1,4 @@
-# Hola, soy Daniel 👋
+# Hola, soy Daniel
  
 Desarrollador **Full Stack** de Buenos Aires. **Técnico Universitario en Programación (UTN FRA)** y estudiante de Ingeniería en Sistemas.
  
